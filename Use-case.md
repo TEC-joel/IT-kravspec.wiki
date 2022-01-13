@@ -1,6 +1,9 @@
-## Use case - diagram og beskrivelser
-Der er et eksempel på krav.spec. på ItsLearning.
-### Use case diagram (uml standard)
+**Use case diagram efter UML standarden**
+
 ![](https://github.com/TEC-joel/IT-kravspec/blob/main/wiki_images/usecasediagram.png)
-### Use case beskrivelse
+
+**Use case beskrivelse**
+
 ![](https://github.com/TEC-joel/IT-kravspec/blob/main/wiki_images/usecasebeskrivelse.png)
+
+Eksemplet er fra Kravspecifikationen på ItsLearning.
