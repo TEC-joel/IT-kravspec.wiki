@@ -1,1 +1,1 @@
-**TEC - Datateknikker, programmeringsspeciale**
+**![image](https://user-images.githubusercontent.com/33120542/149312301-03097256-c867-4a47-95dc-b57ffe0f6314.png) Datateknikker, programmeringsspeciale**
