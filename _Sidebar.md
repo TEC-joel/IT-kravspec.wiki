@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](ttps://github.com/TEC-joel/IT-kravspec/wiki)
+* [Home](https://github.com/TEC-joel/IT-kravspec/wiki)
 
 **Indhold**
 
